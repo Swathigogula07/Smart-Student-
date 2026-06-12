@@ -1,0 +1,7 @@
+﻿
+> backend@1.0.0 start
+> node server.js
+
+Γùç injected env (3) from .env // tip: Γùê encrypted .env [www.dotenvx.com]
+Server running on http://localhost:5000
+MongoDB connected

@@ -1,0 +1,10 @@
+{
+  "name": "smart-student-frontend",
+  "private": true,
+  "scripts": {
+    "start": "cd .--template && npm run dev",
+    "dev": "cd .--template && npm run dev",
+    "build": "cd .--template && npm run build",
+    "preview": "cd .--template && npm run preview"
+  }
+}
